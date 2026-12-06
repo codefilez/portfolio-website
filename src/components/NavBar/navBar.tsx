@@ -4,7 +4,6 @@ import { StyledAppBar, StyledLinkV2, StyledLogo, StyledNavLinks } from "./styles
 const links = [
   { to: `/`, label: `Home` },
   { to: `/books`, label: `Books` },
-  { to: `/blog`, label: `Blog` },
 ];
 
 export const NavBar = () => (
