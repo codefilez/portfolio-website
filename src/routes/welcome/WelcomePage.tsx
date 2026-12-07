@@ -11,7 +11,7 @@ export const WelcomePage = () => {
       <Container maxWidth="md" sx={{ pt: { xs: 10, md: 14 }, pb: 8, textAlign: `center` }}>
         <Chip
           icon={<CodeIcon sx={{ fontSize: `1rem !important` }} />}
-          label="Software Engineer · Sim Racer · Reader"
+          label="Software Engineer · Woodworker · Sim Racer · Reader"
           size="small"
           sx={{
             mb: 3,
@@ -27,7 +27,7 @@ export const WelcomePage = () => {
         </Typography>
         <Typography variant="h6" color="text.secondary" sx={{ mb: 5, fontWeight: 400, maxWidth: 640, mx: `auto` }}>
           I write backend systems and the occasional frontend, read a lot of
-          engineering books, and spend evenings chasing tenths of a second
+          engineering books, make things out of wood, and spend evenings chasing tenths of a second
           around virtual race tracks.
         </Typography>
         <Stack direction="row" spacing={2} sx={{ justifyContent: `center` }}>

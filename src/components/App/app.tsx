@@ -1,6 +1,8 @@
 import React from "react";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import { WelcomePage } from "../../routes/welcome/WelcomePage";
+import { AboutPage } from "../../routes/about/AboutPage";
+import { WorkshopPage } from "../../routes/workshop/WorkshopPage";
 import { BooksPage } from "../../routes/books/booksPage";
 import { Footer } from "../Footer";
 import { ThemeProvider } from "@mui/system";
@@ -85,6 +87,8 @@ export const App: React.FC<EmptyProps> = () => {
             <NavBar />
             <Routes>
               <Route path="/" element={<WelcomePage />} />
+              <Route path="about" element={<AboutPage />} />
+              <Route path="workshop" element={<WorkshopPage />} />
               <Route path="books" element={<BooksPage />} />
             </Routes>
             <Footer />

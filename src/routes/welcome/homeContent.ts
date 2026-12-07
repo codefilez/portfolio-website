@@ -18,6 +18,12 @@ export const skills = [
 
 export const projects: Project[] = [
   {
+    name: `Offcut`,
+    description: `A woodworking design app I built to plan my own projects before any lumber gets cut.`,
+    tags: [`Woodworking`, `TypeScript`, `CAD`],
+    url: `https://github.com/run3wide`,
+  },
+  {
     name: `Traditional Fantasy API`,
     description: `A backend service that pulls iRacing career telemetry and hands it to Claude to write race-by-race narrative recaps instead of just stat lines.`,
     tags: [`Kotlin`, `Spring Boot`, `Claude API`],

@@ -3,6 +3,8 @@ import { StyledAppBar, StyledLinkV2, StyledLogo, StyledNavLinks } from "./styles
 
 const links = [
   { to: `/`, label: `Home` },
+  { to: `/about`, label: `About` },
+  { to: `/workshop`, label: `Workshop` },
   { to: `/books`, label: `Books` },
 ];
 
