@@ -2,7 +2,6 @@ import React from "react";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import { WelcomePage } from "../../routes/welcome/WelcomePage";
 import { BooksPage } from "../../routes/books/booksPage";
-import { BlogPage } from "../../routes/blog/blogPage";
 import { Footer } from "../Footer";
 import { ThemeProvider } from "@mui/system";
 import { StyledDiv } from "./styles";
@@ -87,7 +86,6 @@ export const App: React.FC<EmptyProps> = () => {
             <Routes>
               <Route path="/" element={<WelcomePage />} />
               <Route path="books" element={<BooksPage />} />
-              <Route path="blog" element={<BlogPage />} />
             </Routes>
             <Footer />
           </BrowserRouter>

@@ -33,20 +33,10 @@ export const WelcomePage = () => {
         <Stack direction="row" spacing={2} sx={{ justifyContent: `center` }}>
           <Button
             component={RouterLink}
-            to="/blog"
+            to="/books"
             variant="contained"
             size="large"
             endIcon={<ArrowOutwardIcon />}
-          >
-            Read the blog
-          </Button>
-          <Button
-            component={RouterLink}
-            to="/books"
-            variant="outlined"
-            size="large"
-            color="inherit"
-            sx={{ borderColor: `rgba(148,163,184,0.35)`, color: `text.primary` }}
           >
             See my bookshelf
           </Button>
@@ -82,7 +72,7 @@ export const WelcomePage = () => {
           A mix of side projects, experiments, and tools I built because I
           wanted them to exist.
         </Typography>
-        <Grid container spacing={3}>
+        <Grid container spacing={3} sx={{ justifyContent: `center` }}>
           {projects.map((project) => (
             <Grid key={project.name} size={{ xs: 12, md: 4 }}>
               <ProjectCard project={project} />
