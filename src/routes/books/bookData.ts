@@ -36,25 +36,4 @@ export const books: Book[] = [
     summary: `Uncle Bob at his most opinionated. The TDD case studies are useful; the manifesto chapters less so.`,
     tags: [`Craft`, `Testing`],
   },
-  {
-    id: `staff-engineer`,
-    title: `The Staff Engineer's Path`,
-    author: `Tanya Reilly`,
-    summary: `Concrete language for the ambiguity of senior IC roles — glue work, writing things down, staying calibrated.`,
-    tags: [`Career`, `Leadership`],
-  },
-  {
-    id: `designing-data-intensive`,
-    title: `Designing Data-Intensive Applications`,
-    author: `Martin Kleppmann`,
-    summary: `The book every backend engineer name-drops. The replication and consensus chapters changed how I reason about failure.`,
-    tags: [`Distributed Systems`, `Databases`],
-  },
-  {
-    id: `accelerate`,
-    title: `Accelerate`,
-    author: `Nicole Forsgren, Jez Humble, Gene Kim`,
-    summary: `The research behind "ship smaller and more often." Short, dense, and useful to hand to a skeptical manager.`,
-    tags: [`DevOps`, `Process`],
-  },
 ];
